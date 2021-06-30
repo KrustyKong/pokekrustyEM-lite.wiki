@@ -1,0 +1,29 @@
+Welcome to the pokekrustyEM-lite wiki!
+
+
+iv's on status screen:
+hella useful so you dont have to go into a save editor to check iv's.
+https://www.pokecommunity.com/showpost.php?p=10161688&postcount=77
+
+`// show IVs/EVs/stats on button presses
+else if (gMain.newKeys & R_BUTTON)
+{
+    if (sMonSummaryScreen->currPageIndex == PSS_PAGE_SKILLS)
+    {
+        BufferIvOrEvStats(0);
+    }
+}
+else if (gMain.newKeys & L_BUTTON)
+{
+    if (sMonSummaryScreen->currPageIndex == PSS_PAGE_SKILLS)
+    {
+        BufferIvOrEvStats(1);
+    }
+}
+else if (gMain.newKeys & START_BUTTON)
+{
+    if (sMonSummaryScreen->currPageIndex == PSS_PAGE_SKILLS)
+    {
+        BufferIvOrEvStats(2);
+    }
+}`
