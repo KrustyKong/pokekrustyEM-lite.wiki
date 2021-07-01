@@ -27,3 +27,6 @@ else if (gMain.newKeys & START_BUTTON)
         BufferIvOrEvStats(2);
     }
 }`
+
+inherting IV's via item (destiny knot in later gens):
+https://www.pokecommunity.com/showpost.php?p=10161151
