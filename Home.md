@@ -32,3 +32,4 @@ inherting IV's via item (destiny knot in later gens):
 https://www.pokecommunity.com/showpost.php?p=10161151
 
 standardized exp share in pokekrustyEM-lite/src/battle_script_commands.c
+since grinding in this game is a pain and its easier to clone rare candies 
