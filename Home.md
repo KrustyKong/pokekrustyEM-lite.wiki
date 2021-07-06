@@ -1,9 +1,14 @@
 Welcome to the pokekrustyEM-lite wiki!
 
 
+***
+
 iv's on status screen:
+(src\pokemon_summary_screen.c)
 hella useful so you dont have to go into a save editor to check iv's.
 https://www.pokecommunity.com/showpost.php?p=10161688&postcount=77
+
+
 
 `// show IVs/EVs/stats on button presses
 else if (gMain.newKeys & R_BUTTON)
@@ -27,6 +32,8 @@ else if (gMain.newKeys & START_BUTTON)
         BufferIvOrEvStats(2);
     }
 }`
+
+***
 
 inherting IV's via item (destiny knot in later gens):
 https://www.pokecommunity.com/showpost.php?p=10161151
