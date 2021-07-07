@@ -40,3 +40,8 @@ https://www.pokecommunity.com/showpost.php?p=10161151
 
 standardized exp share in pokekrustyEM-lite/src/battle_script_commands.c
 since grinding in this game is a pain and its easier to clone rare candies 
+
+
+***
+making all moves deletalbe (fuck hm's)
+https://www.pokecommunity.com/showpost.php?p=10232764&postcount=185
